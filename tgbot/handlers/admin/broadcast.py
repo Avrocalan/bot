@@ -37,7 +37,7 @@ broadcast = Dialog(
                "\n• {selected}"),
         types_kbd,
         Group(Button(Const("Отмена"), id="Cancel", on_click=on_finish),
-              Next(Const("Далее")), width=2, keep_rows=False),
+              Next(Const("Далее")), width=2),
         getter=get_data,
         state=Broadcast.broadcast_type,
     ),
@@ -50,7 +50,7 @@ broadcast = Dialog(
                "\nМаксимальное кол-во символов: 4096</i>"),
         Url(Const("Про форматирование"), Const("https://lifehacker.ru/formatirovanie-teksta-v-telegram/")),
         Button(Const("Отмена"), id="Cancel", on_click=on_finish),
-        Group(Back(Const("Назад")), Next(Const("Далее")), width=2, keep_rows=False),
+        Group(Back(Const("Назад")), Next(Const("Далее")), width=2),
         MessageInput(broadcast_text),
         getter=get_text,
         state=Broadcast.broadcast_text,
@@ -60,7 +60,7 @@ broadcast = Dialog(
                "{image_id}"),
         MessageInput(broadcast_image),
         Button(Const("Отмена"), id="Cancel", on_click=on_finish),
-        Group(Back(Const("Назад")), Next(Const("Далее")), width=2, keep_rows=False),
+        Group(Back(Const("Назад")), Next(Const("Далее")), width=2),
         getter=get_image,
         state=Broadcast.broadcast_image
     ))  # @TODO починить выбор картинки
